@@ -1,52 +1,432 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <meta name="Gabriel Fordan" content="Marketer and Developer" />
-    <!-- CSS only -->
-    <link
-      rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha2/css/bootstrap.min.css"
-      integrity="sha384-DhY6onE6f3zzKbjUPRc2hOzGAdEf4/Dz+WJwBvEYL/lkkIsI3ihufq9hk9K4lVoK"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <title>Title</title>
-  </head>
-  <body>
-    <nav class="navbar navbar-expand-sm navbar-light bg-primary">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">primary</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-toggle="collapse"
-          data-target="#navbarID"
-          aria-controls="navbarID"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarID">
-          <div class="navbar-nav">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
-          </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gabriel Fordan">
+    <meta name="description" content="Gabriel Fordan - ServiceNow Consultant & AI Tech Consultant. Expert in ServiceNow development, AI integration, and enterprise automation solutions.">
+    <title>Gabriel Fordan | ServiceNow Consultant & AI Tech Expert</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-text">GF</span>
+                <span class="logo-name">Gabriel Fordan</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#articles">Articles</a>
+                <a href="#contact" class="btn-contact">Contact</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
-      </div>
     </nav>
-    <h1>This is my Portfolio</h1>
-    <!-- JavaScript Bundle with Popper.js -->
-    <script
-      src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha2/js/bootstrap.bundle.min.js"
-      integrity="sha384-BOsAfwzjNJHrJ8cZidOg56tcQWfp6y72vEJ8xQ9w6Quywb24iOsW913URv1IS4GD"
-      crossorigin="anonymous"
-    ></script>
-  </body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>ServiceNow Certified Professional</span>
+                </div>
+                <h1 class="hero-title">
+                    ServiceNow Consultant
+                    <span class="gradient-text">Transforming Enterprise Operations</span>
+                </h1>
+                <p class="hero-description">
+                    Expert ServiceNow consultant specializing in platform development, AI integration, and enterprise automation.
+                    Empowering organizations to optimize workflows and drive digital transformation.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Get in Touch</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        <span>View Services</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="grid-pattern"></div>
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2>Versatile ServiceNow Professional</h2>
+                <p>Building innovative solutions at the intersection of ServiceNow and AI</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        I'm a ServiceNow consultant at <strong>ValueFlow</strong>, passionate about leveraging the ServiceNow platform
+                        to solve complex enterprise challenges. With comprehensive platform experience and a focus on emerging technologies,
+                        I help organizations maximize their ServiceNow investment.
+                    </p>
+                    <p>
+                        My expertise spans ServiceNow development, scripting best practices, and cutting-edge AI integrations.
+                        As an active content creator on <strong>Medium</strong> and <strong>SN-Tricks</strong>, I share knowledge
+                        and insights to help the ServiceNow community grow and succeed.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>ServiceNow Certified Administrator (CSA)</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>ServiceNow Application Developer (CAD)</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>AI & Automation Specialist</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Technical Writer & Educator</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What I Offer</span>
+                <h2>Professional Services</h2>
+                <p>Comprehensive ServiceNow and AI consulting solutions</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card primary-service">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <span class="service-badge">Primary Focus</span>
+                    <h3>ServiceNow Consulting</h3>
+                    <p>
+                        End-to-end ServiceNow solutions including platform implementation, custom development,
+                        workflow automation, and system integration. Expert guidance on ITSM, CSM, and ITOM modules.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Platform Implementation & Configuration</li>
+                        <li><i class="fas fa-check"></i> Custom Application Development</li>
+                        <li><i class="fas fa-check"></i> Workflow Automation & Optimization</li>
+                        <li><i class="fas fa-check"></i> Integration & API Development</li>
+                        <li><i class="fas fa-check"></i> Performance Tuning & Best Practices</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <span class="service-badge">Secondary Focus</span>
+                    <h3>AI Tech Consulting</h3>
+                    <p>
+                        Cutting-edge AI integration services focusing on Voice AI, AI Agents, and intelligent automation
+                        within enterprise platforms. Transform your ServiceNow instance with AI capabilities.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> AI Agent Implementation</li>
+                        <li><i class="fas fa-check"></i> Voice AI Integration</li>
+                        <li><i class="fas fa-check"></i> Machine Learning Solutions</li>
+                        <li><i class="fas fa-check"></i> Intelligent Automation</li>
+                        <li><i class="fas fa-check"></i> AI Strategy & Roadmapping</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technical Skills</span>
+                <h2>Core Expertise</h2>
+                <p>Deep knowledge across ServiceNow platform and modern technologies</p>
+            </div>
+            <div class="expertise-grid">
+                <div class="expertise-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>ServiceNow Development</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">Client Scripts</span>
+                        <span class="skill-tag">Business Rules</span>
+                        <span class="skill-tag">Script Includes</span>
+                        <span class="skill-tag">UI Policies</span>
+                        <span class="skill-tag">Workflows</span>
+                        <span class="skill-tag">Flow Designer</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">GlideRecord/GlideAjax</span>
+                    </div>
+                </div>
+                <div class="expertise-category">
+                    <div class="category-header">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Platform Modules</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">ITSM</span>
+                        <span class="skill-tag">CSM</span>
+                        <span class="skill-tag">ITOM</span>
+                        <span class="skill-tag">Discovery</span>
+                        <span class="skill-tag">Service Portal</span>
+                        <span class="skill-tag">Performance Analytics</span>
+                    </div>
+                </div>
+                <div class="expertise-category">
+                    <div class="category-header">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI & Automation</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">AI Agents</span>
+                        <span class="skill-tag">Voice AI</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">NLP Integration</span>
+                        <span class="skill-tag">Predictive Intelligence</span>
+                        <span class="skill-tag">Automation Frameworks</span>
+                    </div>
+                </div>
+                <div class="expertise-category">
+                    <div class="category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Technologies</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">AngularJS</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">XML</span>
+                        <span class="skill-tag">JSON</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Jelly</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Knowledge Sharing</span>
+                <h2>Recent Articles & Insights</h2>
+                <p>Sharing expertise through technical writing and tutorials</p>
+            </div>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-platform">SN-Tricks</span>
+                        <span class="article-date">2025</span>
+                    </div>
+                    <h3>AI Agents in ServiceNow: Transforming Enterprise Automation</h3>
+                    <p>
+                        Exploring how AI agents are revolutionizing enterprise automation within the ServiceNow platform,
+                        creating intelligent, autonomous systems that enhance productivity.
+                    </p>
+                    <a href="https://sn-tricks.com/blog/ai-agents-transforming-servicenow-enterprise-automation/"
+                       class="article-link" target="_blank" rel="noopener">
+                        Read Article <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-platform">SN-Tricks</span>
+                        <span class="article-date">2025</span>
+                    </div>
+                    <h3>The Future of Voice AI in Enterprise: ServiceNow CSM Leading the Revolution</h3>
+                    <p>
+                        Deep dive into how Voice AI is transforming customer service management, examining the future
+                        of conversational AI in enterprise applications.
+                    </p>
+                    <a href="https://sn-tricks.com/blog/voice-ai-enterprise-future-servicenow-csm/"
+                       class="article-link" target="_blank" rel="noopener">
+                        Read Article <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-platform">Medium</span>
+                        <span class="article-date">2023</span>
+                    </div>
+                    <h3>Mastering Client Scripts in ServiceNow: A Definitive Guide</h3>
+                    <p>
+                        Comprehensive guide covering client scripts fundamentals, best practices, and advanced techniques
+                        for ServiceNow developers looking to master client-side scripting.
+                    </p>
+                    <a href="https://medium.com/@gabrielfordan/mastering-client-scripts-in-servicenow-a-definitive-guide-d2610f5f3d11"
+                       class="article-link" target="_blank" rel="noopener">
+                        Read Article <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
+                <article class="article-card">
+                    <div class="article-meta">
+                        <span class="article-platform">SN-Tricks</span>
+                        <span class="article-date">2024</span>
+                    </div>
+                    <h3>Mastering ServiceNow Scripting: Tips, Tricks, and Best Practices</h3>
+                    <p>
+                        Essential scripting techniques, performance optimization strategies, and best practices every
+                        ServiceNow developer and consultant should know.
+                    </p>
+                    <a href="https://sn-tricks.com/blog/mastering-servicenow-scripting/"
+                       class="article-link" target="_blank" rel="noopener">
+                        Read Article <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </article>
+            </div>
+            <div class="articles-cta">
+                <a href="https://medium.com/@gabrielfordan" class="btn btn-secondary" target="_blank" rel="noopener">
+                    <i class="fab fa-medium"></i>
+                    <span>View All Articles on Medium</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Let's Build Something Great</h2>
+                    <p class="contact-description">
+                        Looking for a ServiceNow consultant to optimize your platform, implement AI solutions,
+                        or drive your digital transformation? I'd love to hear about your project.
+                    </p>
+                    <div class="contact-methods">
+                        <a href="https://www.linkedin.com/in/gabrielfordan/" class="contact-method" target="_blank" rel="noopener">
+                            <div class="method-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">LinkedIn</span>
+                                <span class="method-value">Connect with me</span>
+                            </div>
+                        </a>
+                        <a href="https://medium.com/@gabrielfordan" class="contact-method" target="_blank" rel="noopener">
+                            <div class="method-icon">
+                                <i class="fab fa-medium"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Medium</span>
+                                <span class="method-value">@gabrielfordan</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="method-details">
+                                <span class="method-label">Current Role</span>
+                                <span class="method-value">ServiceNow Consultant @ ValueFlow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="card-glow"></div>
+                    <h3>Quick Connect</h3>
+                    <p>Available for ServiceNow consulting projects and collaborations</p>
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/gabrielfordan/" class="btn btn-primary" target="_blank" rel="noopener">
+                            <i class="fab fa-linkedin"></i>
+                            <span>Message on LinkedIn</span>
+                        </a>
+                        <a href="https://medium.com/@gabrielfordan/about" class="btn btn-secondary" target="_blank" rel="noopener">
+                            <i class="fab fa-medium"></i>
+                            <span>View Profile</span>
+                        </a>
+                    </div>
+                    <div class="availability">
+                        <div class="status-indicator"></div>
+                        <span>Available for new projects</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">GF</span>
+                    </div>
+                    <p>ServiceNow Consultant & AI Tech Expert</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#expertise">Expertise</a>
+                    <a href="#articles">Articles</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/gabrielfordan/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://medium.com/@gabrielfordan" target="_blank" rel="noopener" aria-label="Medium">
+                        <i class="fab fa-medium"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gabriel Fordan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
 </html>
